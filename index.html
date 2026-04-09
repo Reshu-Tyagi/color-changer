@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Changer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="h-screen flex items-center justify-center transition-all duration-500" id="body">
+
+    <div class="text-center">
+        <h1 class="text-3xl font-bold mb-4">🎨 Color Changer</h1>
+
+        <p class="mb-4 text-lg">
+            Color Code: <span id="colorCode" class="font-semibold">#FFFFFF</span>
+        </p>
+
+        <button 
+            onclick="changeColor()" 
+            class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-xl shadow-md transition">
+            Change Color
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
